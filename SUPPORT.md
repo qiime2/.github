@@ -1,18 +1,18 @@
-# Getting help with QIIME 2
+# Getting help with QIIME 2, MOSHPIT, and `rachis`
 
-## QIIME 2 Users
+## Users
 
 Are you looking for:
-- the QIIME 2 homepage? That's [https://qiime2.org](https://qiime2.org).
-- learning resources for microbiome marker gene (i.e., amplicon) analysis? See the [QIIME 2 *amplicon distribution* documentation](https://amplicon-docs.readthedocs.io).
-- learning resources for microbiome metagenome analysis? See the [MOSHPIT documentation](https://moshpit.readthedocs.io).
-- learning resources for the QIIME 2 Framework (Q2F)? See [Using QIIME 2](https://use.qiime2.org).
-- installation instructions, plugins, books, videos, workshops, or resources? See the [QIIME 2 Library](https://library.qiime2.org).
+- the homepage of [QIIME 2](https://qiime2.org), [MOSHPIT](https://moshpit.qiime2.org), or [`rachis`](https://rachis.org)?
+- learning resources for microbiome marker gene (i.e., amplicon) analysis? See [*Microbiome marker gene analysis with QIIME 2*](https://docs.qiime2.org).
+- learning resources for microbiome metagenome analysis? See [*Whole metagenome analysis with MOSHPIT*](https://moshpit.qiime2.org).
+- learning resources for the [`rachis`](https://news.rachis.org/en/latest/glossary/#term-rachis) framework? See [*Using `rachis`*](https://use.rachis.org).
+- installation instructions, [plugins](https://news.rachis.org/en/latest/glossary/#term-plugin), books, videos, workshops, or resources? See [`rachis-library`](https://library.rachis.org).
 - general help? See the [QIIME 2 Forum](https://forum.qiime2.org).
 
-## QIIME 2 Developers
+## Developers
 
-Check out [Developing with QIIME 2](https://develop.qiime2.org/), which provides tutorials and other documentation for developers.
+Check out [*Developing with `rachis`*](https://develop.rachis.org), which provides tutorials and other documentation for developers.
 If you still need help, please visit us in the [Developer Discussion on the QIIME 2 Forum](https://forum.qiime2.org/c/dev-discussion).
 
 ## Reporting bugs or requesting new features
